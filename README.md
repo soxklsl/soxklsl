@@ -2,7 +2,7 @@
 
 **DevOps · Linux · Python automation**
 
-I’m a third-year Information Systems and Technologies undergraduate at KNRTU–KAI and a DevOps track student at School 21. I’m interested in infrastructure automation, network monitoring, and reliable deployments.
+I’m pursuing a part-time bachelor’s degree in Information Systems and Technologies at KNRTU–KAI (expected graduation: 2029) and taking the DevOps track at School 21. I’m interested in infrastructure automation, network monitoring, and reliable deployments.
 
 ## Featured projects
 
@@ -19,4 +19,4 @@ I defended a graduation project on using AI to predict failures and send early a
 
 ## О себе
 
-Учусь на 3-м курсе КНИТУ-КАИ по направлению «Информационные системы и технологии» и прохожу трек DevOps в «Школе 21». Интересуюсь автоматизацией инфраструктуры, мониторингом сетей и надёжностью развёртывания. Дипломный проект посвятила предиктивному оповещению о сбоях в корпоративной сети с применением ИИ.
+Учусь заочно в КНИТУ-КАИ по направлению «Информационные системы и технологии» (ожидаемый выпуск в 2029 году) и прохожу трек DevOps в «Школе 21». Интересуюсь автоматизацией инфраструктуры, мониторингом сетей и надёжностью развёртывания. Дипломный проект посвятила предиктивному оповещению о сбоях в корпоративной сети с применением ИИ.
